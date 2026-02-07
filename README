@@ -1,0 +1,30 @@
+# ⚽ Liverpool FC Homepage Clone
+
+Este proyecto es un **clon de la página de inicio del Liverpool FC**, desarrollado como práctica de **maquetación web** aplicando **HTML, CSS y JavaScript** bajo la metodología **Mobile First**.
+
+## 🚀 Características principales
+
+- **Diseño responsivo**: pensado primero para dispositivos móviles y luego adaptado a pantallas más grandes.
+- **Menú hamburguesa interactivo**: al hacer clic, despliega el **navbar** en vista mobile.
+- **Secciones con slides dinámicos**: carruseles que permiten mover **cards** hacia la derecha e izquierda.
+- **Maquetación semántica**: uso correcto de etiquetas HTML para mejorar accesibilidad y estructura.
+- **Animaciones y transiciones**: efectos en la navegación y los slides para una experiencia más fluida.
+
+## 🛠️ Tecnologías utilizadas
+
+- **HTML5** → estructura semántica del contenido.
+- **CSS3** → estilos, diseño responsivo y animaciones.
+- **JavaScript (ES6+)** → interacción del menú hamburguesa y funcionalidad de los slides.
+
+## 📱 Metodología
+
+El proyecto se desarrolló siguiendo el enfoque **Mobile First**, asegurando que la experiencia en dispositivos móviles sea óptima antes de escalar a pantallas más grandes.
+
+
+## 🎯 Objetivo
+
+El objetivo de este proyecto es **practicar maquetación web moderna**, aplicar principios de **responsive design** y mejorar habilidades en **interactividad con JavaScript**.
+
+
+
+📅 **Fecha:** 07/02/26
